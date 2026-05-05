@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CLAMB|TECH - School Laptops</title>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Orbitron', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: radial-gradient(circle at top left, #fa6bbf 10%, #f984ef 70%, #e94f75 100%);
+    color: #fff0fa;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  header {
+    background: linear-gradient(90deg, #e94f75 0%, #fa6bbf 50%, #f984ef 100%);
+    color: #fff0fa;
+    padding: 2rem 1rem;
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-shadow: 0 0 12px #f984ef;
+  }
+  main {
+    flex-grow: 1;
+    padding: 3rem 1rem;
+    text-align: center;
+  }
+  main h1 {
+    font-size: 3rem;
+    color: #e94f75;
+    margin-bottom: 2rem;
+    letter-spacing: 5px;
+  }
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(250px,1fr));
+    gap: 2.5rem;
+    max-width: 1100px;
+    margin: 0 auto 4rem auto;
+  }
+  a.product-link {
+    color: inherit;
+    text-decoration: none;
+  }
+  .product-card {
+    background: rgba(255, 214, 235, 0.2);
+    border-radius: 15px;
+    padding: 1.5rem;
+    box-shadow: 0 0 15px #fa6bbf88;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+  }
+  .product-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px #f984efe0;
+  }
+  .product-img {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+    margin-bottom: 1rem;
+    border-radius: 10px;
+    background-color: #fff0fa44;
+  }
+  .product-name {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #e94f75;
+    margin-bottom: 0.5rem;
+  }
+  .product-desc {
+    font-size: 1rem;
+    color: #ffd6eb;
+    margin-bottom: 1rem;
+    min-height: 40px;
+  }
+  .product-price {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #fa6bbf;
+  }
+  .btn-back {
+    background: linear-gradient(45deg, #e94f75, #fa6bbf);
+    padding: 1rem 3rem;
+    color: white;
+    font-size: 1.3rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    box-shadow: 0 0 25px #fa6bbfbb, 0 0 40px #e94f75cc inset;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 1.5rem;
+  }
+  .btn-back:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 40px #fff0faee, 0 0 60px #fa6bbfff inset;
+  }
+  footer {
+    background: linear-gradient(90deg, #e94f75 0%, #fa6bbf 50%, #f984ef 100%);
+    color: #fff0fa;
+    text-align: center;
+    padding: 1rem 1rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+  }
+</style>
+</head>
+<body>
+<header>CLAMB|TECH</header>
+<main>
+  <h1>School Laptops Collection</h1>
+  <div class="products-grid">
+    <a href="buynow.html" class="product-link">
+      <div class="product-card">
+        <img src="https://laptopmedia.com/wp-content/uploads/2021/03/2-5-e1615379958554.jpg"  class="product-img" />
+        <div class="product-name">CLAMB|TECH Lenovo V15 </div>
+        <div class="product-desc">AMD Ryzen 5 5500U	20GB	1TB SSD	15.6″ FHD	Overall Best</div>
+        <div class="product-price">₱$2999</div>
+        
+      </div>
+    </a>
+    <a href="buynow.html" class="product-link">
+      <div class="product-card">
+        <img src="https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6427/6427569ld.jpg" " class="product-img" />
+        <div class="product-name">CLAMB|TECH HP 14</div>
+        <div class="product-desc">Intel Celeron N4020	4GB	64GB eMMC	14″ HD	Best Budget</div>
+        <div class="product-price">$999</div>
+      </div>
+    </a>
+    <a href="buynow.html" class="product-link">
+      <div class="product-card">
+        <img src="https://laptopmedia.com/wp-content/uploads/2021/04/2-23-e1618159997936.jpg" " class="product-img" />
+        <div class="product-name">CLAMB|TECH Acer Aspire 3</div>
+        <div class="product-desc">Ryzen 3 7320U	8GB	128GB SSD	15.6″ FHD	Balance & value</div>
+        <div class="product-price">$1899.99</div>
+      </div>
+    </a>
+    <a href="buynow.html" class="product-link">
+      <div class="product-card">
+        <img src="https://store.hp.com/UKStore/Html/Merch/Images/c05488712_1750x1285.jpg"  class="product-img" />
+        <div class="product-name">CLAMB|TECH HP Pavilion x360</div>
+        <div class="product-desc">Pentium Silver N6000	8GB	128GB SSD	14″ Touch	2-in-1 flexibility</div>
+        <div class="product-price">$1959.99</div>
+      </div>
+    </a>
+    <a href="buynow.html" class="product-link">
+      <div class="product-card">
+        <img src="https://m.media-amazon.com/images/I/71lxRGhPMVL._AC_.jpg"  class="product-img" />
+        <div class="product-name">CLAMB|TECH HP 15.6″ FHD</div>
+        <div class="product-desc">Celeron N5095	12GB	512GB SSD	15.6″ FHD	Mid-range multitasker</div>
+        <div class="product-price">$1199.99</div>
+      </div>
+    </a>
+    <a href="buynow.html" class="product-link">
+      <div class="product-card">
+        <img src="https://i5.walmartimages.com/seo/HP-17-17-3-Touchscreen-HD-Business-Laptop-Computer-Intel-Pentium-Silver-N5030-3-1GHz-16GB-DDR4-RAM-512GB-PCIe-SSD-802-11AC-WiFi-Bluetooth-5-0-1-Year_de055b1e-026b-4d43-ac4e-a016746bcc05.0acdaafd73afa30baba86fc3e7fc9b0d.png"class="product-img" />
+        <div class="product-name">CLAMB|TECH HP 17.3″</div>
+        <div class="product-desc">Pentium Silver N5030	16GB	1TB SSD	17.3″ HD+	Large-screen tasks</div>
+        <div class="product-price">$2599.99</div>
+      </div>
+  </div>
+  <a href="LAPTOPS.HTML" class="btn-back">Back to Categories</a>
+</main>
+<footer>© 2026 CLAMB|TECH. All rights reserved.</footer>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CLAMB|TECH - Order Laptop</title>
+<style>
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Orbitron', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: radial-gradient(circle at top left, #fa6bbf 10%, #f984ef 70%, #e94f75 100%);
+    color: #fff0fa;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  header {
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-shadow: 0 0 12px #f984ef;
+    margin-bottom: 2rem;
+  }
+  form {
+    background: rgba(255, 214, 235, 0.2);
+    padding: 2rem 3rem;
+    border-radius: 20px;
+    box-shadow: 0 0 25px #fa6bbfbb;
+    max-width: 400px;
+    width: 90%;
+    text-align: left;
+  }
+  label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: #e94f75;
+  }
+  input[type="text"], input[type="tel"], textarea {
+    width: 100%;
+    padding: 0.7rem;
+    border-radius: 10px;
+    border: none;
+    margin-bottom: 1.5rem;
+    font-size: 1.1rem;
+    font-family: inherit;
+    resize: vertical;
+  }
+  textarea {
+    min-height: 80px;
+  }
+  button {
+    background: linear-gradient(45deg, #e94f75, #fa6bbf);
+    padding: 1rem 3rem;
+    color: white;
+    font-size: 1.3rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    box-shadow: 0 0 25px #fa6bbfbb, 0 0 40px #e94f75cc inset;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 40px #fff0faee, 0 0 60px #fa6bbfff inset;
+  }
+  .btn-back {
+    margin-top: 2rem;
+    display: inline-block;
+    color: #fff0fa;
+    text-decoration: underline;
+    cursor: pointer;
+    font-weight: 600;
+  }
+</style>
+</head>
+<body>
+<header>CLAMB|TECH Order Form</header>
+<form id="orderForm" onsubmit="submitOrder(event)">
+  <label for="nameInput">Full Name:</label>
+  <input type="text" id="nameInput" name="name" placeholder="Your full name" required />
+
+  <label for="phoneInput">Phone Number:</label>
+  <input type="tel" id="phoneInput" name="phone" placeholder="e.g., +63 912 345 6789" required pattern="^[+0-9\s\-]+$" />
+
+  <label for="addressInput">Address:</label>
+  <textarea id="addressInput" name="address" placeholder="Your delivery address" required></textarea>
+
+  <label for="deviceInput">Device to Order:</label>
+  <input type="text" id="deviceInput" name="device" required />
+
+  <button type="submit">Place Order</button>
+</form>
+
+<div class="btn-back" onclick="goBack()">← Back to Products</div>
+
+<script>
+
+  function getDeviceFromURL() {
+    const params = new URLSearchParams(window.location.search);
+    return params.get('device') || '';
+  }
+
+  document.getElementById('deviceInput').value = getDeviceFromURL();
+
+  function submitOrder(event) {
+    event.preventDefault();
+    const name = document.getElementById('nameInput').value.trim();
+    const phone = document.getElementById('phoneInput').value.trim();
+    const address = document.getElementById('addressInput').value.trim();
+    const device = document.getElementById('deviceInput').value.trim();
+
+    if (!name || !phone || !address || !device) {
+      alert('Please fill in all required fields.');
+      return;
+    }
+
+    alert(`Thank you, ${name}! Your order for "${device}" has been received.\nWe will contact you at ${phone}.\nDelivery to: ${address}`);
+
+    document.getElementById('orderForm').reset();
+  }
+
+  function goBack() {
+    window.history.back();
+  }
+</script>
+</body>
+</html>

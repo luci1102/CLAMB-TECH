@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CLAMB|TECH Categories</title>
+<style>
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Orbitron', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: radial-gradient(circle at top left, #fa6bbf 10%, #f984ef 70%, #e94f75 100%);
+    color: #fff0fa;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  header {
+    font-size: 3rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-shadow: 0 0 12px #f984ef;
+    margin-bottom: 2rem;
+  }
+  .choice-button {
+    background: linear-gradient(45deg, #e94f75, #fa6bbf);
+    border: none;
+    padding: 1rem 3rem;
+    margin: 1rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white;
+    border-radius: 40px;
+    cursor: pointer;
+    box-shadow: 0 0 25px #fa6bbfbb, 0 0 40px #e94f75cc inset;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .choice-button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 40px #fff0faee, 0 0 60px #fa6bbfff inset;
+  }
+</style>
+</head>
+<body>
+<header>CLAMB|TECH Laptop Categories</header>
+<button class="choice-button" onclick="redirectTo('office.html')">Office Work</button>
+<button class="choice-button" onclick="redirectTo('school.html')">School Work</button>
+<button class="choice-button" onclick="redirectTo('gaming.html')">Gaming</button>
+<button class="choice-button" onclick="redirectTo('CLAMBTECH.html')">Home</button>
+
+<script>
+  function redirectTo(page) {
+    window.location.href = page;
+  }
+</script>
+</body>
+</html>
